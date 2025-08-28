@@ -1,0 +1,42 @@
+<div style="justify-items: center; color: white;">
+    <h1>Welcome!</h1>
+    <h6 style="padding-bottom: 10px;">Use these awesome forms to login or create new account in your project for free.</h6>
+</div>
+
+
+<div class="signup-container" style="padding-bottom: 20px;">
+  <h2>Register with</h2>
+
+  <div class="social-buttons">
+   <button class="social-btn"><i class="fab fa-facebook-f"></i></button>
+    <button class="social-btn"><i class="fab fa-apple"></i></button>
+    <button class="social-btn"><i class="fab fa-google"></i></button>
+  </div>
+
+  <div class="divider">or</div>
+
+  <form>
+    <input type="text" placeholder="Name" class="input-box" />
+    <input type="email" placeholder="Email" class="input-box" />
+    <input type="password" placeholder="Password" class="input-box" />
+    <select class="input-box" required>
+  <option value="">Select Role</option>
+  <option value="admin">Admin</option>
+  <option value="superadmin">Superadmin</option>
+  <option value="user">User</option>
+</select>
+
+
+    <label class="terms">
+      <input type="checkbox" />
+      I agree the <strong>Terms and Conditions</strong>
+    </label>
+
+    <button type="submit" class="submit-btn">Sign up</button>
+  </form>
+
+  <p class="signin-link">
+    Already have an account?
+    <a [routerLink]="['/sign-in']">Sign in</a>
+  </p>
+</div>
